@@ -1,0 +1,40 @@
+{
+  "name": "figma-mcp-auth",
+  "version": "1.0.0",
+  "description": "Fix 'Dynamic Client Registration rejected (HTTP 403)' when connecting a non-catalog MCP client to Figma's remote MCP server. Mints an OAuth token via the allow-listed Codex CLI and injects it into your agent's MCP config as a Bearer header.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "figma-mcp-auth": "bin/figma-mcp-auth.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "figma",
+    "mcp",
+    "mcp-server",
+    "oauth",
+    "dynamic-client-registration",
+    "codex",
+    "claude",
+    "cursor",
+    "403",
+    "bearer-token"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Faizersoftdev/figma-mcp-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Faizersoftdev/figma-mcp-auth/issues"
+  },
+  "homepage": "https://github.com/Faizersoftdev/figma-mcp-auth#readme"
+}
